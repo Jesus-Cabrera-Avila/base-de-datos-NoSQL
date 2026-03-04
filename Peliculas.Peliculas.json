@@ -1,0 +1,128 @@
+[{
+  "_id": {
+    "$oid": "69a59387ce26466bbdd12715"
+  },
+  "titulo": "Pulp Fiction",
+  "director": "Quentin Tarantino",
+  "año": 1994,
+  "genero": "Crimen",
+  "calificacion": 8.9,
+  "actores": [
+    "John Travolta",
+    "Uma Thurman",
+    "Samuel L. Jackson",
+    "Bruce Willis"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69a59387ce26466bbdd12716"
+  },
+  "titulo": "El Señor de los Anillos: La Comunidad del Anillo",
+  "director": "Peter Jackson",
+  "año": 2001,
+  "genero": "Fantasía",
+  "calificacion": 8.8,
+  "actores": [
+    "Elijah Wood",
+    "Ian McKellen",
+    "Viggo Mortensen"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69a59387ce26466bbdd12717"
+  },
+  "titulo": "Interestelar",
+  "director": "Christopher Nolan",
+  "año": 2014,
+  "genero": "Ciencia Ficción",
+  "calificacion": 8.6,
+  "actores": [
+    "Matthew McConaughey",
+    "Anne Hathaway",
+    "Jessica Chastain"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69a59387ce26466bbdd12718"
+  },
+  "titulo": "Parásitos",
+  "director": "Bong Joon-ho",
+  "año": 2019,
+  "genero": "Drama",
+  "calificacion": 8.7,
+  "actores": [
+    "Song Kang-ho",
+    "Lee Sun-kyun",
+    "Cho Yeo-jeong"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69a59470ce26466bbdd1271a"
+  },
+  "titulo": "Dune: Parte Dos",
+  "director": "Denis Villeneuve",
+  "año": 2024,
+  "genero": "Ciencia Ficción",
+  "calificacion": 8.7,
+  "actores": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Rebecca Ferguson"
+  ],
+  "comentarios": [
+    {
+      "usuario": "cinefila123",
+      "puntuacion": 9,
+      "comentario": "Visualmente impresionante, una obra maestra."
+    },
+    {
+      "usuario": "fan_del_libro",
+      "puntuacion": 8,
+      "comentario": "Buena adaptación, aunque se salta algunos detalles."
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69a844b44177fcc9095413ce"
+  },
+  "titulo": "Abengers Endgem",
+  "director": [
+    "Antony Ruso",
+    "Yoe Russo"
+  ],
+  "año": 2019,
+  "genero": "Terror",
+  "calificacion": "9.4",
+  "actores": [
+    "Robert Dawni Jr.",
+    "Cris Evans",
+    "Marck Rufalloff"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69a846ba4177fcc9095413d0"
+  },
+  "titulo": "Dragon Ball Super: Broly",
+  "director": "Tatsuya Nagamine",
+  "año ": "2018",
+  "genero": "Accion",
+  "calificacion": 8.7,
+  "actores de voz": "Masako Nosawa, Rio Orikawa, Tochi Furucawa"
+},
+{
+  "_id": {
+    "$oid": "69a848304177fcc9095413d1"
+  },
+  "titulo": "FNAF",
+  "director": "Scott Cawton",
+  "año": "2023",
+  "genero ": "animacion",
+  "calificacion ": "8.4",
+  "actores": "el niño de viaje al centro de la tierra"
+}]
